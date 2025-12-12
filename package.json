@@ -1,5 +1,5 @@
 {
-  "name": "@notainc/gyazo-mcp-server",
+  "name": "@iflow-mcp/gyazo-mcp-server",
   "version": "0.1.0",
   "description": "Official Model Context Protocol server for Gyazo",
   "type": "module",
